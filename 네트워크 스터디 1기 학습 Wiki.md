@@ -112,12 +112,19 @@
 <br/>
 
 <details id="topic-2">
-  <summary>Topic2</summary>
+  <summary>네트워크 연결과 구성 요소</summary>
   <!-- summary 태그에는 주제/키워드를 작성해주세요 -->
   <div markdown="1">
   <!-- div 블럭 내에 정리 내용을 작성합니다.-->
+  
+  ## 네트워크 연결과 구성 요소
+  > <span style="color:grey">_summarized by **yummygyudon**_</span>
 
-  내용 작성
+  ### 네트워크 연결 구분
+
+  ### 네트워크 회선
+
+  ### 네트워크 구성 요 
 
   </div>
 </details>
