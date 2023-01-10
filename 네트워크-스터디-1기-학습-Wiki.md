@@ -164,7 +164,7 @@
     - 전용 회선과는 다르게 <u>속도를 보장하지 않음</u>.
 - 종류
   - **광 랜**(**이더넷**) : Gbps ~ 100 Mbps
-  - [FTTH](#-dwdm--dense-wavelength-division-multiplex--파장-분할-다중화-) : Gbps ~ 100 Mbps
+  - [**FTTH**](#-dwdm--dense-wavelength-division-multiplex--파장-분할-다중화-) : Gbps ~ 100 Mbps
   - **동축 케이블 인터넷** : 수 백 ~ 수 십 Mbps
   - **xDSL**( _ADSL, VDSL, 등_ ) : 수 십 ~ 수 Mbps
     - ADSL(Asymmetric Digital Subscriber Line) : 일반 전화선을 사용하여 고속으로 데이터 통신을 할 수 있는 기술인 DSL중 하나
