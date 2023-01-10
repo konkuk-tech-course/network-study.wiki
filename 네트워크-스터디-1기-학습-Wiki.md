@@ -211,6 +211,7 @@ _* 일반 전용 회선은 본사-지사 연결에 주로 사용_
   - 최근 대부분의 가정에서도 광 접속 기술을 사용하므로 구분하기 쉽지 않음.
 - 최근 인터넷 전용 회선 기술로 **이더넷**이 주로 쓰임
 
+
 ![인터넷전용회선](images/first_term/chap2/인터넷전용회선.png)
 
 <br/>
@@ -241,6 +242,7 @@ _* 일반 전용 회선은 본사-지사 연결에 주로 사용_
 > `MPLS VPN`이 사용되고<br/>
 > 가입자 입장에서는 <u>일반 전용선과 동일한 접속 기술</u>로 사용하면 된다.
 > 
+>
 > ![MPLS-VPN](images/first_term/chap2/MPLS-VPN.png)
 > 
 > <br/>
@@ -304,6 +306,7 @@ _* 일반 전용 회선은 본사-지사 연결에 주로 사용_
 - 트위스티드 페어(Twisted Pair) 케이블
 - 동축(Coaxial) 케이블
 - 광(Fiber-optic) 케이블
+
 
 ![케이블](images/first_term/chap2/케이블.png)
 
@@ -441,7 +444,8 @@ _* 일반 전용 회선은 본사-지사 연결에 주로 사용_
 목적지 MAC 주소의 **위치를 파악한 후**, 목적지까지 **연결된 포트로만** 전기 신호를 보냄.
   - **효율 및 응답 성능** 보장
 
-<img alt="스위치" height="150" src="images/first_term/chap2/스위치.png" width="300"/>
+
+![스위치](images/first_term/chap2/스위치.png)
 
 <br/>
 
@@ -472,8 +476,8 @@ _* 일반 전용 회선은 본사-지사 연결에 주로 사용_
 - **<u>서비스 헬스</u> 체크** 기능
 - **<u>대용량 세션</u> 처리** 기능
 
-<img alt="로드 밸런서" height="300" src="images/first_term/chap2/로드밸런서.png" width="400"/>
 
+![로드밸런서](images/first_term/chap2/로드밸런서.png)
 
 <br/>
 
