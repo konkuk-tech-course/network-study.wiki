@@ -1,6 +1,6 @@
 # 네트워크 스터디 
 
-> 🤚 Welcome to os-study Wiki !!
+> 🤚 Welcome to network-study Wiki !!
 
 **광진구 지역** 스터디 그룹원들이 함께 진행하고 있습니다.<br/>
 **네트워크**에 대한 내용을 학습하고 정리한 내용을 담은 Wiki 입니다.
@@ -17,8 +17,12 @@
 <!-- 우선 이름에 각자의 깃헙 레포 링크/AboutMe 웹페이지 링크 첨부하고 향후 각자 원하는 프로필 사진을 25x25 규격의 원형 png 파일로 등록하는 방식을 사용합시다.
 원치 않으면 이름만 적는 방향으로 진행할게요! -->
 
+- 정동규 (1기)
+- 엄수혁 (1기)
+
 <br/>
 
 ---
 ### Contact Us
+📮 [bang2brew@gmail.com](bang2brew@gmail.com) (정동규) 
 
