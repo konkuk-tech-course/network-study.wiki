@@ -1,7 +1,7 @@
 
 ### 구성
 ```
-os-study.wiki
+network-study.wiki
 ├── (기수별 문서 저장 디렉토리)
 │   ├── (주제별 내용 문서 관리 디렉토리) 
 │   │   ├── (사진 파일1) 
@@ -18,12 +18,12 @@ os-study.wiki
 ---
 ### 사전 작업
 - 각 기수 문서 root 디렉토리 만들기
-    - 디렉토리 이름 형식은 `(기수)기` 입니다. (ex. 1기 → `os-study.wiki/1기`)
+    - 디렉토리 이름 형식은 `(기수)기` 입니다. (ex. 1기 → `network-study.wiki/1기`)
 - 각 기수 문서 root 디렉토리 내에 기수별 학습 카테고리를 정리한 홈페이지 만들기
-    - 참고 : [1기 Home](https://github.com/konkuk-tech-course/os-study/wiki/First_Term_Home)
+    - 참고 : [1기 Home](https://github.com/konkuk-tech-course/network-study/wiki/First_Term_Home)
 - 각 기수 문서 root 디렉토리 내에 각 주제별 문서 관련 파일들을 관리하는 디렉토리를 만들고 해당 디렉토리에 md 파일 및 사진 파일을 저장하세요.
     - 사진 파일은 문서 내에서 사용하는 것이 아닌 이후 수정을 위해 저장하는 용도입니다.
-    - 예시 : `os-study.wiki/1기/운영체제에_대한_정의/운영체제에_대한_정의.md`, `os-study.wiki/1기/운영체제에_대한_정의/운OS_Components.png`
+    - 예시 : `os-study.wiki/1기/네트워크_연결과_구성_요소/네트워크_연결과_구성_요소.md`, `os-study.wiki/1기/네트워크_연결과_구성_요소/운OS_Components.png`
 
 <br/>
 <br/>
@@ -47,7 +47,7 @@ os-study.wiki
 <h1>네트워크 스터디</h1>
 
 - [Home](https://github.com/konkuk-tech-course/os-study/wiki)
-- [How to use](https://github.com/konkuk-tech-course/os-study/wiki)
+- [How to use](https://github.com/konkuk-tech-course/os-study/wiki/How-to-use)
 
 <h2>1기</h2>
 <details>
@@ -75,53 +75,53 @@ os-study.wiki
 
 > ⌜ [IT 엔지니어를 위한 네트워크 입문](https://www.gilbut.co.kr/book/view?bookcode=BN002885) ⌟ 도서의 목차를 참고하였습니다.
 - 목차
-    - [네트워크 시작하기](#read)
+    - [네트워크 시작하기]()
         - 네트워크 구성도 살펴보기
         - 프로토콜
         - OSI 7계층과 TCP/IP
         - OSI 7계층별 이해하기
         - 인캡슐레이션과 디캡슐레이션
 
-    - [네트워크 연결과 구성 요소](#read)
+    - [네트워크 연결과 구성 요소](https://github.com/konkuk-tech-course/network-study/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC_%EC%97%B0%EA%B2%B0%EA%B3%BC_%EA%B5%AC%EC%84%B1_%EC%9A%94%EC%86%8C)
         - 네트워크 연결 구분
         - 네트워크 회선
         - 네트워크 구성 요소
 
-    - [네트워크 통신하기](#read)
+    - [네트워크 통신하기]()
         - 유니캐스트, 멀티캐스트, 브로드캐스트, 애니캐스트
         - MAC 주소
         - IP 주소
         - TCP와 UDP
         - ARP
 
-    - [스위치: 2계층 장비](#read)
+    - [스위치: 2계층 장비]()
         - 스위치 장비 동작
         - VLAN
         - STP
 
-    - [라우터/L3 스위치: 3계층 장비](#read)
+    - [라우터/L3 스위치: 3계층 장비]()
         - 라우터의 동작 방식과 역할
         - 경로 지정 - 라우팅/스위칭
         - 라우팅 설정 방법
 
-    - [로드 밸런서/방화벽: 4계층 장비(세션 장비)](#read)
+    - [로드 밸런서/방화벽: 4계층 장비(세션 장비)]()
         - 4계층 장비의 특징
         - 로드 밸런서
         - 방화벽
         - 4계층 장비를 통과할 때의 유의점(세션 관리)
 
-    - [통신을 도와주는 네트워크 주요 기술](#read)
+    - [통신을 도와주는 네트워크 주요 기술]()
         - NAT/PAT
         - DNS
         - GSLB
         - DHCP
 
-    - [서버 네트워크 기본](#read)
+    - [서버 네트워크 기본]()
         - 서버의 네트워크 설정 및 확인
         - 서버의 라우팅 테이블
         - 네트워크 확인을 위한 명령어
 
-    - [보안](#read)
+    - [보안]()
         - 보안의 개념과 정의
         - 보안 솔루션의 종류
         - 방화벽
@@ -129,18 +129,18 @@ os-study.wiki
         - DDoS 방어 장비
         - VPN
 
-    - [서버의 방화벽 설정/동작](#read)
+    - [서버의 방화벽 설정/동작]()
         - 리눅스 서버의 방화벽 확인 및 관리
         - 윈도 서버의 방화벽 확인 및 관리
 
-    - [이중화 기술](#read)
+    - [이중화 기술]()
         - 이중화 기술 개요
         - LACP
         - 서버의 네트워크 이중화 설정(Windows, Linux)
         - MC-LAG
         - 게이트웨이 이중화
 
-    - [로드 밸런서](#read)
+    - [로드 밸런서]()
         - 부하 분산이란?
         - 부하 분산 방법
         - 헬스 체크
@@ -150,19 +150,19 @@ os-study.wiki
         - 로드 밸런서 유의사항
         - HAProxy를 사용한 로드 밸런서 설정
 
-    - [네트워크 디자인](#read)
+    - [네트워크 디자인]()
         - 2계층/3계층 네트워크
         - 3-Tier 아키텍처
         - 2-Tier 아키텍처
         - 데이터 센터 Zone/PoD 내부망/DMZ망/인터넷망
         - 케이블링과 네트워크
 
-    - [가상화 기술](#read)
+    - [가상화 기술]()
         - 장비 가상화 기술이란?
         - 벤더별 장비 가상화 기술: 하나의 논리 장비로 만드는 가상화
         - 벤더별 장비 가상화 기술: 여러 개의 논리 장비로 만드는 가상화
 
-    - [가상화 서버를 위한 네트워크](#read)
+    - [가상화 서버를 위한 네트워크]()
         - 가상화 서버 구성 시의 네트워크 설정
         - VMware vSphere
 ```
